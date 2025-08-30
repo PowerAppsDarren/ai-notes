@@ -1,0 +1,5 @@
+{
+  "name": "AI Notes Desktop",
+  "description": "A web application that mimics the look and feel of a desktop Electron app. It's a simple notes application enhanced with AI-powered text summarization using the Gemini API.",
+  "requestFramePermissions": []
+}
